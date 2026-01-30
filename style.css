@@ -1,0 +1,93 @@
+header{
+    background-color: blue;
+    text-align: center;
+    padding:30px;
+    color:black;
+}
+
+body{
+    color:pink;
+    background-color:red;
+    margin:0;
+    padding:0;
+}
+
+section{
+    padding:20px;
+    margin: 20px;
+    background: white;
+    border-radius:8px;
+}
+
+.gallery ul{
+    list-style: none;
+    display: flex;
+    gap: 1px;
+    padding: 2px;
+}
+
+gallery img{
+    width: 50%;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 1px;
+}
+
+design img{
+    max-width: 100%;
+    border: 1px solid red;
+}
+
+.extra-bio{
+    color: orange;
+    font-weight: bold;
+    font-style: italic;
+    margin: 20px;
+    padding: 15px;
+    border:1px solid yellow;
+    overflow: auto;
+}
+
+button:hover{
+    background-color: purple;
+    color: white
+}
+
+.wireframe-container{
+    display: flex;
+    align-items: left;
+    gap: 20px;
+    margin-top:20px;
+}
+
+.wireframe-details{
+    width:40%;
+    font-size: 16px;
+    line-height:1.6;
+}
+.divider{
+    width: 2px;
+
+    background-color:red;
+}
+
+wireframe-image{
+    width: 750px;
+}
+
+.wireframe-image img{
+    max-width: 50%;
+    border: 2px solid orange;
+    padding: 1px;
+    background-color:blue
+}
+footer{
+    background-color: yellow;
+    color: blue;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+footer a:hover{
+    color: red;
+}
